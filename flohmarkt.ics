@@ -6,7 +6,7 @@ X-WR-CALNAME:Flohmarkt Hessenhallen Gießen
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270103@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270103T080000
 DTEND;TZID=Europe/Berlin:20270103T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -15,7 +15,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270207@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270207T080000
 DTEND;TZID=Europe/Berlin:20270207T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -24,7 +24,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270228@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270228T080000
 DTEND;TZID=Europe/Berlin:20270228T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -33,7 +33,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270404@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270404T080000
 DTEND;TZID=Europe/Berlin:20270404T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -42,7 +42,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270502@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270502T080000
 DTEND;TZID=Europe/Berlin:20270502T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -51,7 +51,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270606@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270606T080000
 DTEND;TZID=Europe/Berlin:20270606T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -60,7 +60,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270704@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270704T080000
 DTEND;TZID=Europe/Berlin:20270704T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -69,7 +69,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270801@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270801T080000
 DTEND;TZID=Europe/Berlin:20270801T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -78,7 +78,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20270905@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20270905T080000
 DTEND;TZID=Europe/Berlin:20270905T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -87,7 +87,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20271003@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20271003T080000
 DTEND;TZID=Europe/Berlin:20271003T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -96,7 +96,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20271031@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20271031T080000
 DTEND;TZID=Europe/Berlin:20271031T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
@@ -105,7 +105,7 @@ DESCRIPTION:Antik & Trödel – Hallenflohmarkt in den Hessenhallen Gießen.
 END:VEVENT
 BEGIN:VEVENT
 UID:giessen-hessenhallen-20271205@giessen-flohmarkt-kalender
-DTSTAMP:20261215T034009Z
+DTSTAMP:20261221T165317Z
 DTSTART;TZID=Europe/Berlin:20271205T080000
 DTEND;TZID=Europe/Berlin:20271205T150000
 SUMMARY:Antik & Trödel – Hessenhallen Gießen
